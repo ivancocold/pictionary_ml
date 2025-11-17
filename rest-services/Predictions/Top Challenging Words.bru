@@ -1,0 +1,15 @@
+meta {
+  name: Top Challenging Words
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://127.0.0.1:8000/predictions/top-challenging-words
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtYXR0b0BleGFtcGxlLmNvbSIsImV4cCI6MTc0ODgwNDA0M30.SNcPZ7xQP1DGZXt00zNMVRdLhqtChB9ksGpnSOCgXlo
+}

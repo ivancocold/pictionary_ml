@@ -1,0 +1,15 @@
+meta {
+  name: My Drawings
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://127.0.0.1:8000/drawings/my-drawings
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtYXR0b0BleGFtcGxlLmNvbSIsImV4cCI6MTc0ODcyODI1NH0.N6vE8ImFkKFHWpQNuaDGtOOH5lrT_XUnbBLMFciBzrA
+}

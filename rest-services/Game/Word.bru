@@ -1,0 +1,21 @@
+meta {
+  name: Word
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://127.0.0.1:8000/game/word
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtYXR0b0BleGFtcGxlLmNvbSIsImV4cCI6MTc0Nzk4ODA2OH0.IYXkih804DZiGi-uqjQJdnTFh3DP2uXuJERqykbuEec
+}
+
+body:json {
+  {
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtYXR0b0BleGFtcGxlLmNvbSIsImV4cCI6MTc0NzkzNzI2Nn0.2pduW3Zx8CMuaSTvm2oNFNqn-qEOcsbZ-CTfMLR98XU"
+  }
+}

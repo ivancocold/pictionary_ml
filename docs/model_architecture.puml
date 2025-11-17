@@ -1,0 +1,37 @@
+@startuml
+title Keras Model Architecture and Callbacks
+
+package "Keras Model" {
+  [Input Layer] --> [Conv2D (32, 5x5) + ReLU]
+  [Conv2D (32, 5x5) + ReLU] --> [MaxPooling2D (2x2, same)]
+  [MaxPooling2D (2x2, same)] --> [Conv2D (64, 5x5) + ReLU]
+  [Conv2D (64, 5x5) + ReLU] --> [MaxPooling2D (2x2, same)]
+  [MaxPooling2D (2x2, same)] --> [Conv2D (128, 5x5) + ReLU]
+  [Conv2D (128, 5x5) + ReLU] --> [Flatten]
+  [Flatten] --> [Dense (512) + ReLU]
+  [Dense (512) + ReLU] --> [Dropout (0.6)]
+  [Dropout (0.6)] --> [Dense (128) + ReLU]
+  [Dense (128) + ReLU] --> [Dropout (0.6)]
+  [Dropout (0.6)] --> [Output Dense (num_classes) + Softmax]
+}
+
+package "Training Setup" {
+  [Model] --> [Compile]
+  [Compile] --> [Loss: categorical_crossentropy]
+  [Compile] --> [Optimizer: Adam]
+  [Compile] --> [Metric: Accuracy]
+
+  [Model] --> [Callbacks]
+  [Callbacks] --> [ModelCheckpoint]
+  [Callbacks] --> [EarlyStopping]
+
+  note right of [ModelCheckpoint]
+    Save best model on val_accuracy
+  end note
+
+  note right of [EarlyStopping]
+    Patience = 5 epochs\nRestore best weights
+  end note
+}
+
+@enduml

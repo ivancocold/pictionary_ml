@@ -1,0 +1,76 @@
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: none;
+    z-index: 120;
+    pointer-events: none;
+}
+
+.bubble {
+    position: fixed;
+    top: 50%;
+    /* Increase gap to ~1cm (38px) */
+    left: calc(50% + 187.5px + 50px); /* 187.5px = 375px/2 (canvas max-width/2), 38px = gap */
+    transform: translateY(-50%);
+    min-width: 180px;
+    min-height: 80px;
+    background: #d49a0e;
+    border-radius: 2rem 2rem 2rem 2rem / 2.5rem 2.5rem 2rem 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #fff;
+    z-index: 130;
+    pointer-events: none;
+}
+
+/* Responsive: adjust for small screens */
+@media (max-width: 600px) {
+    .bubble {
+        left: calc(50% + 45vw / 2 + 20px); /* canvas is 90vw, so half is 45vw */
+        min-width: 120px;
+        padding: 1rem 0.5rem;
+        font-size: 0.95rem;
+    }
+}
+
+.bubble::after,
+.bubble::before {
+    content: '';
+    position: absolute;
+    background: #d49a0e;
+    color: #fff;
+    border-radius: 50%;
+    opacity: 0.95;
+}
+
+.bubble::before {
+    width: 28px;
+    height: 28px;
+    left: -22px;
+    bottom: 18px;
+}
+
+.bubble::after {
+    width: 16px;
+    height: 16px;
+    left: -36px;
+    bottom: 8px;
+}
+
+.text {
+    text-align: center;
+    font-weight: bold;
+}
+
+.word {
+    font-style: italic;
+    color: #fffbe7;
+}

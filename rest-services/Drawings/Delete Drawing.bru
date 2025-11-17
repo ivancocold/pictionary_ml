@@ -1,0 +1,19 @@
+meta {
+  name: Delete Drawing
+  type: http
+  seq: 2
+}
+
+delete {
+  url: http://127.0.0.1:8000/drawings/delete/{{drawing_id}}
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtYXR0b0BleGFtcGxlLmNvbSIsImV4cCI6MTc0ODgwMDMyMX0.v2GuUrtoOaTOjxkWrGLwfwZWN2NVd8Ct8kSbOoqN9w0
+}
+
+vars:pre-request {
+  drawing_id: 683c39cadaf8fab9603c9fb3
+}

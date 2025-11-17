@@ -1,0 +1,28 @@
+.nav {
+    width: 100%;
+    max-width: 800px;
+    padding: 1rem 2rem;
+    margin: 1rem auto 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 2rem;
+    position: relative;
+    z-index: 2;
+}
+
+.icon {
+    color: #fff;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-bottom: 4rem;
+    height: 7rem;
+    cursor: pointer;
+}

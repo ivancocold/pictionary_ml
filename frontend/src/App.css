@@ -1,0 +1,120 @@
+/* .App {
+  text-align: center;
+} */
+
+
+.App-header {
+    background-color: #282c34;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: calc(10px + 2vmin);
+    color: white;
+}
+
+.App-link {
+    color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.card {
+    position: relative;
+    border-radius: 2rem; /* very rounded corners */
+    padding: 2rem; /* inner spacing */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+    z-index: 1; /* above the bg but below any other overlay */
+}
+
+/* Logo card */
+.logo-card {
+    width: 360px;
+    height: auto;
+    display: flex;
+    background-color: rgba(119, 106, 153);
+    justify-content: center;
+    align-items: center;
+    margin-right: -4rem;
+    margin-left: 3rem;
+    margin-bottom: 8rem;
+    z-index: 2;
+}
+
+.logo-card-account {
+    width: 80%;
+    height: auto;
+    display: flex;
+    background-color: rgba(119, 106, 153, 0.7);
+    justify-content: center;
+    align-items: center;
+    margin-left: 2rem;
+    z-index: 2;
+}
+
+
+/* LoginPage card */
+.login-card {
+    width: 480px; /* or the exact size of your mockup */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(160, 173, 212, 0.5);
+}
+
+.create-card {
+    display: flex;
+    flex-direction: row; /* side by side */
+    align-items: center;
+    justify-content: space-between; /* equal space around */
+    width: 100%;
+    max-width: 900px;
+    background-color: rgba(160, 173, 212, 0.5);
+    padding: 2rem;
+    border-radius: 2rem;
+}
+
+/* we drop fixed max-widths */
+.create-form {
+    flex: 1; /* takes all remaining space */
+    margin: 0 1rem; /* inner gap */
+    width: 70%; /* inner gap */
+}
+
+.create-logo {
+    flex: 1; /* each takes 1 part */
+    margin: 0 1rem;
+    width: 30%; /* inner gap */
+}
+
+
+.app {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0%;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%; /* Allows children to reach 100% */
+}
+
+body {
+    background: url('./assets/bg.jpg') no-repeat center center fixed;
+    background-size: cover; /* this is the key to cover the whole screen */
+    filter: brightness(90%);
+}

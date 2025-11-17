@@ -1,0 +1,44 @@
+@startuml
+title Pictionary ML App – Architecture Overview
+
+actor User
+
+package "Frontend (React / Streamlit)" {
+    component "Drawing Canvas" as Canvas
+    component "Game UI\n(score, category, timer)" as GameUI
+    component "Dashboard\n(data visualizations)" as Dashboard
+}
+
+package "Backend API (FastAPI)" {
+    component "API Router" as APIRouter
+    component "Prediction Service" as Predictor
+    component "User & Score DB Access" as CRUD
+    database "PostgreSQL / Firebase" as DB
+}
+
+package "ML Model" {
+    component "Preprocessing" as Preprocessing
+    component "CNN Model\n(TensorFlow/Keras)" as CNN
+    component "Model Training" as Training
+    component "Inference Script" as Inference
+    database "QuickDraw Dataset" as QDDataset
+    folder "Saved Model\n(.h5 file)" as SavedModel
+}
+
+User --> Canvas : draws object
+Canvas --> APIRouter : send base64 image
+APIRouter --> Predictor : classify sketch
+Predictor --> Inference : load + predict
+Inference --> SavedModel
+Predictor --> CRUD : store result
+CRUD --> DB
+
+GameUI --> APIRouter : select word category
+Dashboard --> CRUD : fetch scores, stats
+
+QDDataset --> Preprocessing
+Preprocessing --> Training
+Training --> CNN : train
+CNN --> SavedModel : save model
+
+@enduml

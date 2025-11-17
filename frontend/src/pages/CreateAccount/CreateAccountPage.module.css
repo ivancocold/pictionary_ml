@@ -1,0 +1,75 @@
+.form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.title {
+    text-align: left;
+    margin-bottom: 1.5rem;
+    font-size: clamp(1.25rem, 5vw, 1.5rem);
+    color: #40355B;
+}
+
+.field {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.icon {
+    position: absolute;
+    top: 50%;
+    left: 0.5rem;
+    transform: translateY(-50%);
+}
+
+.input {
+    width: 80%;
+    padding: 0.5rem 0.5rem 0.5rem 2rem;
+    border: none;
+    border-bottom: 1px solid #333;
+    background: transparent;
+
+}
+
+.input:focus {
+    outline: none;
+}
+
+.btn {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    width: 100%;
+    border: none;
+    border-radius: 999px;
+    background: #61548e;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.backLink {
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.backLink a {
+    color: #40355B;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.error {
+    color: #c00;
+    font-size: 0.9rem;
+    text-align: center;
+}

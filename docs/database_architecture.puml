@@ -1,0 +1,37 @@
+@startuml
+
+entity "users" {
+  +_id : ObjectId
+  username : string
+  created_at : datetime
+}
+
+entity "words" {
+  +_id : ObjectId
+  word : string
+}
+
+entity "drawings" {
+  +_id : ObjectId
+  user_id : ObjectId
+  word_id : ObjectId
+  drawing_data : JSON
+  created_at : datetime
+}
+
+entity "predictions" {
+  +_id : ObjectId
+  drawing_id : ObjectId
+  predicted_word_id : ObjectId
+  confidence : float
+  top_k_preds : JSON
+  model_version : string
+  created_at : datetime
+}
+
+' Relationships
+drawings }o--|| users : "drawn by"
+drawings }o--|| words : "drawn word"
+predictions }o--|| drawings : "prediction of"
+
+@enduml

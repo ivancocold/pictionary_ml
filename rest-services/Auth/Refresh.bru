@@ -1,0 +1,17 @@
+meta {
+  name: Refresh
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://127.0.0.1:8000/auth/refresh
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "refresh_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtYXR0b0BleGFtcGxlLmNvbSIsImV4cCI6MTc0ODQ0MjU0OCwidHlwZSI6InJlZnJlc2gifQ.2T0WG_FKOccp6cQUJB1_MXUp-QLyxTof_hLI3yAh7M0"
+  }
+}

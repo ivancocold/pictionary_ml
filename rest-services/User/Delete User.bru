@@ -1,0 +1,21 @@
+meta {
+  name: Delete User
+  type: http
+  seq: 2
+}
+
+delete {
+  url: http://127.0.0.1:8000/user/delete
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtYXR0b0BleGFtcGxlLmNvbSIsImV4cCI6MTc0ODYwNjYxNX0._x4NS02VwJkb67NOBpBWsSyPpZvw4nEbAsnsG6pWMh4
+}
+
+body:json {
+  {
+    "password":"zob"
+  }
+}

@@ -1,0 +1,48 @@
+# --- Python ---
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.py[cod]
+.Python
+env/
+venv/
+ENV/
+*.env
+*.sqlite3
+
+# --- Model Artifacts ---
+model/saved_models/
+checkpoints/
+*.h5
+*.pt
+
+# --- Node.js / Frontend ---
+node_modules/
+build/
+dist/
+*.log
+
+# --- System Files ---
+.DS_Store
+Thumbs.db
+
+# --- JetBrains IDEs ---
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# --- Visual Studio Code ---
+.vscode/
+
+# --- Others ---
+*.swp
+*.bak
+*.tmp
+
+# --- Data raw files ---
+model/data/raw/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/

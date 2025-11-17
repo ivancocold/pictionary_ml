@@ -1,0 +1,12 @@
+numpy
+tensorflow-cpu
+scikit-learn
+pillow
+fastapi
+uvicorn[standard]
+pymongo
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt
+email-validator
+python-dotenv

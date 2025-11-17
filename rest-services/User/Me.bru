@@ -1,0 +1,15 @@
+meta {
+  name: Me
+  type: http
+  seq: 3
+}
+
+get {
+  url: http://127.0.0.1:8000/user/me
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtYXR0b0BleGFtcGxlLmNvbSIsImV4cCI6MTc0ODYwNjYxNX0._x4NS02VwJkb67NOBpBWsSyPpZvw4nEbAsnsG6pWMh4
+}
