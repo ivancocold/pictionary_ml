@@ -19,7 +19,7 @@ Pictionary ML is a full-stack application where users draw a randomly chosen wor
 
 1. Clone the repository:
     ```sh
-    git clone https://devops.telecomste.fr/le-bars.matteo/Pictionary-ML.git
+    git clone https://github.com/ivancocold/pictionary_ml.git
     cd Pictionary-ML
     ```
 2. Build and run the containers:
